@@ -4,6 +4,8 @@ public class Test {
 
     // Méthode pour afficher un message de bienvenue
     public static void afficherBienvenue(String nom) {
+        System.out.println("Bienvenue ");
+        
         System.out.println("Bienvenue " + nom + " dans le programme !");
     }
 
