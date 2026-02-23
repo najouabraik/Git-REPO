@@ -7,7 +7,6 @@ public class Test {
         System.out.println("Bienvenue ");
         
         System.out.println("Bienvenue " + nom + " dans le programme !");
-        System.out.println("Bienvenue " + nom + " dans le programme !");
     }
 
     public static void main(String[] args) {
